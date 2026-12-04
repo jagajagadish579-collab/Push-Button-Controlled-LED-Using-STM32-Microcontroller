@@ -32,6 +32,7 @@ Circuit Connections
 8. Repeat steps 5–7 continuously.
 9. Program – Embedded C
 10. while (1)
+## Program
 {
     // Check whether the push button is pressed
     if (HAL_GPIO_ReadPin(GPIOA, GPIO_PIN_0) == GPIO_PIN_SET)

@@ -33,21 +33,8 @@ Circuit Connections
 9. Program – Embedded C
 10. while (1)
 ## Program
-{
-    // Check whether the push button is pressed
-    if (HAL_GPIO_ReadPin(GPIOA, GPIO_PIN_0) == GPIO_PIN_SET)
-    {
-        // Turn ON the LED
-        HAL_GPIO_WritePin(GPIOB, GPIO_PIN_3, GPIO_PIN_SET);
-    }
-    else
-    {
-        // Turn OFF the LED
-        HAL_GPIO_WritePin(GPIOB, GPIO_PIN_3, GPIO_PIN_RESET);
-    }
+<img width="838" height="654" alt="image" src="https://github.com/user-attachments/assets/f69cff0c-1eb8-4057-9b9a-9ebab64e6fd5" />
 
-    HAL_Delay(20);
-}
 ## Result
 <img width="1348" height="580" alt="image" src="https://github.com/user-attachments/assets/75a43a7a-72e1-404b-8bef-e79eed76d39b" />
 
